@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temple of Gujarat - Visitor Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            text-align: center;
+            color: #333;
+        }
+
+        .container {
+            background-color: #fff;
+            margin: 50px auto;
+            padding: 40px;
+            max-width: 500px;
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #257de1;
+        }
+
+        .form {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+        }
+
+        textarea {
+            height: 100px;
+        }
+
+        input[type="submit"] {
+            background-color: #257de1;
+            color: white;
+            padding: 10px 20px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #1e5f1f;
+        }
+
+        .footer a {
+            font-size: 20px;
+            color: #257de1;
+            text-decoration: none;
+        }
+
+
+        .footer:hover a {
+            color: #1e5f1f;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Temple of Gujarat Visitor Form</h1>
+        <p>We would love to know more about your experience and suggestions for improving our temple.</p>
+
+        <form>
+            <div class="form">
+                <label for="name">Full Name:</label>
+                <input type="text">
+            </div>
+
+            <div class="form">
+                <label for="email">Email Address:</label>
+                <input type="email">
+            </div>
+            <label for="Country"> Country</label>
+    <select name="country" id="country">
+
+        <option name="India">India</option>
+        <option name="Afghanistan">Afghanistan</option>
+        <option name="Australia">Australia</option>
+        <option name="Sri Lanka">Sri Lanka</option>
+        <option name="Pakistan">Pakistan</option>
+        <option name="Brazil">Brazil</option>
+        <option name="Nepal">Nepal</option>
+        <option name="Nigeria">Nigeria</option>
+        <option name="Norway">Norway</option>
+        <option name="Canada">Canada</option>
+    </select>
+    <label for="State">State </label>
+    <select name="State" id="State">
+        <option name="Andhra Pradesh">Andhra Pradesh</option>
+        <option name="Arunachal Pradesh">Arunachal Pradesh</option>
+        <option name="Assam">Assam</option>
+        <option name="Bihar">Bihar</option>
+        <option name="Chhattisgarh">Chhattisgarh</option>
+        <option name="Goa">Goa</option>
+        <option name="Gujarat">Gujarat</option>
+        <option name="Haryana">Haryana</option>
+        <option name="Himachal Pradesh">Himachal Pradesh</option>
+        <option name="Jharkhand">Jharkhand</option>
+        <option name="Karnataka">Karnataka</option>
+        <option name="Kerala">Kerala</option>
+        <option name="Madhya Pradesh">Madhya Pradesh</option>
+        <option name="Maharashtra">Maharashtra</option>
+        <option name="Manipur">Manipur</option>
+        <option name="Meghalaya">Meghalaya</option>
+        <option name="Mizoram">Mizoram</option>
+        <option name="Nagaland">Nagaland</option>
+        <option name="Odisha">Odisha</option>
+        <option name="Punjab">Punjab</option>
+        <option name="Rajasthan">Rajasthan</option>
+        <option name="Sikkim">Sikkim</option>
+        <option name="Tamil Nadu">Tamil Nadu</option>
+        <option name="Telangana">Telangana</option>
+        <option name="Tripura">Tripura</option>
+        <option name="Uttar Pradesh">Uttar Pradesh</option>
+        <option name="Uttarakhand">Uttarakhand</option>
+        <option name="West Bengal">West Bengal</option>
+    </select>
+
+            <div class="form">
+                <label for="message">Message/Feedback:</label>
+                <textarea id="message"></textarea>
+            </div>
+
+            <div class="form">
+                <input type="submit" value="Submit Feedback">
+            </div>
+        </form>
+
+        <div class="footer">
+            <p><a href="Temples Of Gujarat.html">Thank you for visiting</a></p>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOMNATH TEMPLE</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            font-style: italic;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(to bottom, #f5f7fa, #e4e8ed);
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            background-color: rgba(0, 204, 247, 0.6);
+            padding: 20px;
+            border-radius: 15px;
+            font-size: 3rem;
+            text-align: center;
+            color: #ffffff;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+            margin: 20px 0;
+            background: linear-gradient(to right, #8e44ad, #e91e63);
+        }
+
+        h1:hover {
+            text-shadow: 4px 4px 10px rgba(0, 0, 0, 0.8);
+        }
+
+        h2 {
+            text-align: center;
+            color: #9b59b6;
+            margin: 25px 0;
+            text-decoration: underline;
+            transition: color 0.3s ease;
+        }
+
+        h2:hover {
+            color: #f39c12;
+        }
+
+        p {
+            font-size: 1.25rem;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 80%;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            border-left: 6px solid #16a085;
+        }
+
+        p:hover {
+            transform: scale(1.05);
+            border-left: 6px solid #e74c3c;
+        }
+
+        img {
+            margin: 20px auto;
+            border-radius: 15px;
+            border: 5px solid #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: block;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+        }
+
+        iframe {
+            width: 80%;
+            max-width: 800px;
+            height: 450px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            border: 5px solid #fff;
+        }
+
+        iframe:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+        }
+
+        .footer {
+            text-decoration: none;
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #9b59b6;
+            border-radius: 10px;
+        }
+
+        .footer a {
+            color: #f39c12;
+            font-size: 1.5rem;
+            transition: color 0.3s ease;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: #ff5722;
+            text-decoration: none;
+        }
+        
+        /* New styles for map and travel booking */
+        .map-container {
+            width: 80%;
+            max-width: 800px;
+            margin: 40px auto;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+            border: 5px solid #fff;
+            position: relative;
+            text-align: center;
+        }
+
+        .map-image {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .map-overlay {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 10px 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .travel-booking {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px auto;
+            max-width: 80%;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .travel-booking h2 {
+            color: #9b59b6;
+            margin-bottom: 20px;
+        }
+
+        .booking-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .booking-link {
+            display: inline-block;
+            background: linear-gradient(to right, #8e44ad, #e91e63);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .booking-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(to right, #e91e63, #8e44ad);
+        }
+
+        .location-info {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 80%;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+                padding: 15px;
+            }
+            
+            p {
+                font-size: 1.1rem;
+                max-width: 90%;
+            }
+            
+            .map-container {
+                width: 90%;
+            }
+            
+            .travel-booking {
+                max-width: 90%;
+            }
+            
+            .booking-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1><b><i>SOMNATH TEMPLE</i></b></h1>
+
+    <p>The intricately carved honey-coloured Somnath temple on the western edge of the state is believed to be the place
+        where the first of the twelve holy jyotirlingas emerged in India – a spot where Shiva appeared as a fiery column
+        of light. The temple lies at the meeting of Kapila, Hiran, and Sarasvati rivers, and the waves of the Arabian
+        Sea ebb and flow touching the shore on which it is constructed. The ancient temple's timeline can be traced from
+        649 BC but is believed to be older than that. The present form was reconstructed in 1951.</p>
+
+    <p>A description of the temple by Al-Biruni, an Arab traveller, was so glowing that it prompted a visit in 1024 by a
+        most unwelcome tourist – the legendary looter Mahmud of Ghazni from Afghanistan. At that time, the temple was so
+        wealthy that it had 300 musicians, and even 300 barbers. Mahmud of Ghazni took the town and temple after a
+        two-day battle in which it's said 70,000 defenders died. Having stripped the temple of its fabulous wealth,
+        Mahmud destroyed it. So began a pattern of destruction and rebuilding that continued for centuries.</p>
+
+    <div align="center">
+        <img src="https://th.bing.com/th/id/R.9319745b257526ea30c73e7744a853d0?rik=fqJ0YmhC28RRpw&riu=http%3a%2f%2fwww.whoa.in%2f201604-Whoa%2fshree-somnath-jyotirlinga-temple-images-photo-wallpaper---somnath-wallpapers-free-download.jpg&ehk=7TT8tB7jW3PR0bCcSnDpxlS%2fTFmPR5QPphTQSZ93Tx8%3d&risl=&pid=ImgRaw&r=0"
+            width="500" height="500" border="10">
+    </div>
+    
+    <div align="center">
+        <h2><b><i><U>SOMNATH JYOTIRLINGA</U></i></b></h2>
+    </div>
+    
+    <p>Dedicated to Lord Shiva, the Somnath Temple is one of the most important spiritual sites in the Hindu circuit.
+        Believed to be the first of the 12 jyotirlingas (devotional shrines of Lord Shiva) in the country, the temple
+        sees a large footfall every year.</p>
+
+    <p>The Somnath temple is located close to the ancient trading port of Veraval, one of three in Gujarat from where
+        Indian merchants departed to trade goods. The 11th-century Persian historian Al-Biruni states that Somnath has
+        become so famous because "it was the harbor for seafaring people and a station for those who went to and fro
+        between Sufala in the country of Zanj (east Africa) and China".</p>
+
+    <div align="center">
+        <iframe src="https://www.youtube.com/embed/wgzwq5QE74U?autoplay=1&mute=1" width="800" height="450"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+    </div>
+
+    <!-- Travel Booking Section -->
+    <div class="travel-booking">
+        <h2><b><i><U>Plan Your Visit</U></i></b></h2>
+        <p>Book your travel to Somnath Temple with these trusted services:</p>
+        <div class="booking-links">
+            <a href="https://www.irctc.co.in" target="_blank" class="booking-link">Book Train Tickets (IRCTC)</a>
+            <a href="https://www.redbus.in" target="_blank" class="booking-link">Book Bus Tickets (RedBus)</a>
+            <a href="https://www.makemytrip.com" target="_blank" class="booking-link">Flight & Hotel Booking</a>
+        </div>
+    </div>
+
+    <!-- Map Section -->
+    <h2><b><i><U>Location of Somnath Temple</U></i></b></h2>
+    <p class="location-info">Somnath Temple is located in Prabhas Patan near Veraval in Gujarat, on the western coast of India.</p>
+    
+    <div class="map-container">
+        <div class="map-overlay">Somnath Temple Location</div>
+        <img src="https://maps.googleapis.com/maps/api/staticmap?center=Somnath+Temple,Veraval,Gujarat,India&zoom=13&size=800x400&maptype=roadmap&markers=color:red%7Clabel:T%7C20.8880,70.4010&key=AIzaSyCkUOdZ5y7hMm0yrcCQoCvLwzdM6M8s5qk" 
+             alt="Map showing Somnath Temple location" class="map-image">
+    </div>
+
+    <div class="footer">
+        <a href="Dwarka.html" style="float: inline-start; font-size: x-large;">&larr;</a>
+        <a href="Temples Of Gujarat.html">|| हर हर महादेव ||</a>
+        <a href="Kashtbhanjan dev.html" style="float: inline-end; font-size: x-large;">&rarr;</a>
+    </div>
+
+</body>
+
+</html>
